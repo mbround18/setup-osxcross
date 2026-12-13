@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
+    "github>mbround18/.github:automerge",
     "github>mbround18/.github",
     "config:base"
   ]
